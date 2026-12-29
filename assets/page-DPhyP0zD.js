@@ -32,9 +32,9 @@ import{r as e}from"./rolldown-runtime-S-ySWqyJ.js";import{i as t,r as n}from"./f
 `:``}var Un={dump:Hn},Wn=Rt.load;Rt.loadAll,Un.dump;var Gn=`---
 key: about
 index: "05"
-title: About
-label: Meet Litchee Lab
-intro: Discover our team, journey and network of collaborators.
+title: 关于南荔
+label: 我们的故事
+intro: 了解南荔的教育主张、成长历程与全球创新网络。
 x: 66
 y: 70
 href: /about
