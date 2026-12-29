@@ -328,7 +328,27 @@ h1{font-size:clamp(47px,5.35vw,76px);font-weight:500;line-height:1.03;letter-spa
 #archive>.chapter-research{justify-content:center}
 .journey-height-probe{position:absolute;visibility:hidden;pointer-events:none;left:0;top:0;display:block;overflow:hidden}
 @media(max-width:750px){.chapter-gallery-roots{aspect-ratio:1.5}}
-</style></head>
+</style><style id="mascot-motion-style">
+/* The mascot stays an illustration; perspective, a shallow silhouette and a soft moving ground shadow give it a 2.5D presence. */
+.mascot-motion { --mascot-x:0deg; --mascot-y:0deg; --mascot-roll:0deg; --mascot-px:0px; --mascot-py:0px; perspective:850px; }
+.mascot-motion .mascot-ground { position:absolute; left:33%; bottom:8%; width:34%; height:3.7%; border-radius:50%; background:#624b3428; filter:blur(5px); transform:scale(.96); animation:mascotShadow 4.2s ease-in-out infinite; }
+.mascot-motion .mascot-float { display:block; position:relative; transform-style:preserve-3d; animation:mascotFloat 4.2s ease-in-out infinite; }
+.mascot-motion .mascot-tilt { display:block; position:relative; transform-style:preserve-3d; transform:translate3d(var(--mascot-px),var(--mascot-py),0) rotateX(var(--mascot-x)) rotateY(var(--mascot-y)) rotateZ(var(--mascot-roll)); transition:transform .52s cubic-bezier(.2,.7,.25,1); }
+.mascot-motion .mascot-depth { position:absolute; inset:0; background:url('assets/manifesto-mascot.png') center/contain no-repeat; filter:brightness(.62) saturate(.8); transform:translateZ(-8px); }
+.mascot-motion .mascot-tilt img { position:relative; transform:translateZ(7px); filter:drop-shadow(0 5px 4px #5037211a); }
+@keyframes mascotFloat { 0%,100% { transform:translate3d(0,0,0); } 50% { transform:translate3d(0,-10px,0); } }
+@keyframes mascotShadow { 0%,100% { transform:scale(.96); opacity:.8; } 50% { transform:scale(.82); opacity:.48; } }
+@media(max-width:900px){.mascot-motion .mascot-ground{bottom:8%;filter:blur(3px)}}
+@media(prefers-reduced-motion:reduce){.mascot-motion .mascot-float,.mascot-motion .mascot-ground{animation:none}.mascot-motion .mascot-tilt{transform:none;transition:none}.mascot-motion .mascot-depth{display:none}.mascot-motion .mascot-tilt img{transform:none}}
+
+/* Animated eyes sit on the mascot's visor, in the same three-dimensional plane as the face. */
+.mascot-motion{--mascot-eye-x:0%;--mascot-eye-y:0%}
+.mascot-motion .mascot-pupil{display:block;position:absolute;top:41.3%;width:3.35%;height:4.8%;border-radius:50%;background:#39210f;pointer-events:none;transform:translate3d(calc(-50% + var(--mascot-eye-x)),calc(-50% + var(--mascot-eye-y)),8px);transition:transform .38s cubic-bezier(.2,.7,.25,1);backface-visibility:hidden}
+.mascot-pupil-left{left:51.5%}.mascot-pupil-right{left:68.1%}
+.mascot-pupil::after{content:"";position:absolute;left:20%;top:15%;width:29%;height:22%;border-radius:50%;background:#fff9e6}
+@media(prefers-reduced-motion:reduce){.mascot-motion .mascot-pupil{transform:translate(-50%,-50%);transition:none}}
+</style>
+</head>
 <body>
 <a class="skip" href="#main">跳至正文</a>
 <header class="learners-nav"><a href="https://litchee.site/" class="learners-brand" aria-label="返回 Litchee Lab 首页"><img src="assets/litchee-logo.png" alt="南荔科创教育 Litchee Lab"/></a><a href="https://litchee.site/" class="back-home">返回数字实验室 <span>↗</span></a></header>
@@ -338,7 +358,7 @@ h1{font-size:clamp(47px,5.35vw,76px);font-weight:500;line-height:1.03;letter-spa
 <nav class="about-section-nav" aria-label="About 页面内容"><div class="wrap"><a href="#manifesto">我们的主张</a><a href="#journey">成长档案</a><a href="#network">全球网络</a></div></nav>
 <section id="manifesto" class="section"><div class="wrap"><div class="head"><div><div class="eyebrow">Our Manifesto · 我们的主张</div><h2>Unlock Creativity.</h2></div><p>让每个人的创造力得以释放。<br>我们希望每个人都能认识自己、理解世界，并拥有参与改变世界的能力。</p></div>
 <div class="manifesto-map manifesto-flip-map">
-<figure class="manifesto-map-art"><img src="assets/manifesto-mascot.png" alt="南荔小荔枝吉祥物"></figure>
+<figure class="manifesto-map-art mascot-motion"><span class="mascot-ground" aria-hidden="true"></span><span class="mascot-float"><span class="mascot-tilt"><span class="mascot-depth" aria-hidden="true"></span><img src="assets/manifesto-mascot.png" alt="南荔小荔枝吉祥物"><span class="mascot-pupil mascot-pupil-left" aria-hidden="true"></span><span class="mascot-pupil mascot-pupil-right" aria-hidden="true"></span></span></span></figure>
 <article class="manifesto-note note-see"><button type="button" class="belief-flip" aria-pressed="false" aria-label="See，翻转查看理念说明" aria-describedby="note-see-desc"><span class="belief-flip-inner"><span class="belief-face belief-front"><span class="belief-content"><span class="belief-word">See</span></span></span><span class="belief-face belief-back"><span class="belief-content" id="note-see-desc"><span class="belief-zh">看见自己，也看见社会。</span><span class="belief-description">看见每个人的独特性，理解并包容彼此的差异；理解他人的处境和社会系统的运作，在真实世界中找到自己的位置。</span></span></span></span></button></article>
 <article class="manifesto-note note-make"><button type="button" class="belief-flip" aria-pressed="false" aria-label="Make，翻转查看理念说明" aria-describedby="note-make-desc"><span class="belief-flip-inner"><span class="belief-face belief-front"><span class="belief-content"><span class="belief-word">Make</span></span></span><span class="belief-face belief-back"><span class="belief-content" id="note-make-desc"><span class="belief-zh">把想法转化为现实。</span><span class="belief-description">广泛掌握设计与工程的方法、工具和技术，在动手实践、测试与迭代中，发展将想法变成现实的能力。</span></span></span></span></button></article>
 <article class="manifesto-note note-connect"><button type="button" class="belief-flip" aria-pressed="false" aria-label="Connect，翻转查看理念说明" aria-describedby="note-connect-desc"><span class="belief-flip-inner"><span class="belief-face belief-front"><span class="belief-content"><span class="belief-word">Connect</span></span></span><span class="belief-face belief-back"><span class="belief-content" id="note-connect-desc"><span class="belief-zh">连接知识、人与世界。</span><span class="belief-description">打通知识孤岛，跨越学科、文化与地域的边界，让不同的经验与视角在交流和协作中产生新的可能。</span></span></span></span></button></article>
@@ -521,4 +541,50 @@ document.querySelectorAll('.belief-flip').forEach(button=>{
 })();
 </script>
 
+<script id="mascot-motion-controller">
+(() => {
+  const map = document.querySelector('.manifesto-flip-map');
+  const art = map?.querySelector('.mascot-motion');
+  if (!art) return;
+  const reduce = window.matchMedia('(prefers-reduced-motion: reduce)');
+  const fine = window.matchMedia('(hover: hover) and (pointer: fine)');
+  const clamp = (v) => Math.max(-1, Math.min(1,v));
+  const setPose = (x=0,y=0,accent=false) => {
+    if(reduce.matches){x=0;y=0;}
+    art.style.setProperty('--mascot-x', `${(-y*(accent?12:10)).toFixed(2)}deg`);
+    art.style.setProperty('--mascot-y', `${(x*(accent?19:15)).toFixed(2)}deg`);
+    art.style.setProperty('--mascot-roll', `${(x*3).toFixed(2)}deg`);
+    art.style.setProperty('--mascot-px', `${(x*7).toFixed(2)}px`);
+    art.style.setProperty('--mascot-py', `${(y*4).toFixed(2)}px`);
+    art.style.setProperty('--mascot-eye-x', `${(x*61).toFixed(2)}%`);
+    art.style.setProperty('--mascot-eye-y', `${(y*45).toFixed(2)}%`);
+  };
+  const cardPose = card => {
+    if(!card) return false;
+    const x=card.matches('.note-make,.note-good')?1:-1;
+    const y=card.matches('.note-connect,.note-good')?1:-1;
+    setPose(x,y,true);return true;
+  };
+  let frame=0, touchReset;
+  map.addEventListener('pointermove',event=>{
+    if(!fine.matches||reduce.matches)return;
+    const {clientX,clientY}=event;
+    const card=event.target.closest('.manifesto-note');
+    cancelAnimationFrame(frame);
+    frame=requestAnimationFrame(()=>{
+      if(cardPose(card))return;
+      const rect=map.getBoundingClientRect();
+      setPose(clamp((clientX-rect.left-rect.width/2)/(rect.width/2)),clamp((clientY-rect.top-rect.height/2)/(rect.height/2)));
+    });
+  },{passive:true});
+  map.addEventListener('pointerleave',()=>{cancelAnimationFrame(frame);setPose();});
+  map.addEventListener('focusin',event=>{if(event.target.matches(':focus-visible'))cardPose(event.target.closest('.manifesto-note'));});
+  map.addEventListener('focusout',event=>{if(!map.contains(event.relatedTarget))setPose();});
+  map.addEventListener('click',event=>{
+    if(fine.matches||reduce.matches)return;
+    if(cardPose(event.target.closest('.manifesto-note'))){clearTimeout(touchReset);touchReset=setTimeout(()=>setPose(),1200);}
+  });
+  reduce.addEventListener('change',()=>setPose());
+})();
+</script>
 </body></html>
