@@ -1,0 +1,590 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>About · Litchee Lab</title><meta name="description" content="Rooted in Shenzhen, learning and making in the real world. Discover our beliefs, journey and partners.">
+<style>
+:root{--ink:#202221;--paper:#fbfaf6;--white:#fff;--acid:#d8f44a;--orange:#f86b46;--blue:#b6d5f8;--line:#20222124;--max:1320px}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,"PingFang SC","Microsoft YaHei","Noto Sans SC",Arial,sans-serif;line-height:1.65}a{color:inherit;text-decoration:none}button{font:inherit;color:inherit;cursor:pointer}img{width:100%;display:block;object-fit:cover}button:focus-visible,a:focus-visible{outline:3px solid var(--orange);outline-offset:4px}button{border:0;background:none}header{position:sticky;top:0;background:#fbfaf6f5;backdrop-filter:blur(18px);z-index:10;border-bottom:1px solid var(--line)}.nav{max-width:var(--max);display:flex;align-items:center;justify-content:space-between;gap:25px;padding:18px 35px;margin:auto}.brand{display:flex;gap:13px;align-items:center;line-height:1}.mark{width:37px;height:37px;position:relative;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;gap:3px;transform:rotate(-10deg)}.mark i{background:var(--orange);border-radius:70% 50% 65% 40%}.mark i:nth-child(2){background:var(--acid);border-radius:10% 70% 40% 60%}.mark i:nth-child(3){background:var(--blue);border-radius:60% 10% 60% 40%}.mark i:nth-child(4){background:var(--ink);border-radius:40% 70% 10% 60%}.brand b{display:block;font-size:20px;letter-spacing:-1px;font-weight:900}.brand small{font-size:11px;letter-spacing:1px}.links{display:flex;gap:30px;font-size:14px;font-weight:650}.links a:hover{color:#a64025}.home{border:1px solid var(--ink);border-radius:30px;padding:9px 17px;font-size:13px;font-weight:650}.wrap{max-width:var(--max);padding:0 35px;margin:auto}.hero{padding:58px 0 70px;display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:35px;align-items:center}.eyebrow{text-transform:uppercase;letter-spacing:2px;font-size:13px;font-weight:850;display:flex;align-items:center;gap:9px}.eyebrow:before{content:"";width:10px;height:10px;border-radius:2px;background:var(--orange);transform:rotate(15deg)}h1,h2,h3,p{margin:0}h1{font-size:clamp(49px,6.6vw,88px);line-height:.96;letter-spacing:-.065em;font-weight:900;margin:20px 0 25px}h1 em{font-style:normal;display:inline;position:relative;color:#ef5e3a}.hero .lead{font-size:clamp(21px,2.5vw,33px);font-weight:800;line-height:1.4;letter-spacing:-.02em;margin:0 0 18px}.hero .desc{font-size:17px;max-width:490px;color:#4d514e}.hero-visual{position:relative;padding:0 10px 35px 10px}.hero-visual .photo{width:100%;height:clamp(320px,42vw,570px);transform:rotate(1.2deg);border-radius:3px;box-shadow:6px 9px 0 #202221}.hero-visual .cap{position:absolute;bottom:7px;left:0;background:var(--acid);color:var(--ink);font-weight:800;font-size:14px;padding:12px 18px;transform:rotate(-3deg);box-shadow:2px 3px 0 #222}.hero-visual .stamp{position:absolute;right:-12px;top:-24px;width:112px;height:112px;border-radius:50%;background:var(--orange);display:grid;place-content:center;text-align:center;transform:rotate(12deg);font-size:16px;font-weight:900;line-height:1.1;border:2px solid var(--ink)}.stripe{background:var(--ink);color:white;padding:22px 0}.stripe .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px}.stripe strong{font-size:clamp(21px,2.8vw,38px);font-weight:900;letter-spacing:-.04em}.stripe span{font-size:14px;letter-spacing:1px}.section{padding:90px 0;scroll-margin-top:76px}.head{display:flex;justify-content:space-between;gap:24px;align-items:end;margin-bottom:40px}.head h2,h2{font-size:clamp(37px,5.1vw,72px);line-height:1.04;letter-spacing:-.047em;font-weight:900}.head .eyebrow{margin-bottom:14px}.head p{max-width:430px;color:#4b4c48;font-size:17px}.manifesto-grid{display:grid;grid-template-columns:1fr 1fr 1fr;grid-template-rows:240px 240px;gap:14px}.tile{padding:28px;position:relative;overflow:hidden;min-height:220px}.tile h3{font-size:clamp(25px,3vw,43px);letter-spacing:-.045em;line-height:1.04;margin-bottom:17px;font-weight:900}.tile p{font-size:16px;max-width:340px;line-height:1.6}.tile .zh{font-weight:800;margin-bottom:5px}.tile.one{background:var(--acid);grid-column:span 2;display:grid;grid-template-columns:1.2fr .8fr;gap:20px}.tile.one img{height:100%;min-height:0;object-position:center;border:2px solid var(--ink);transform:rotate(2deg)}.tile.two{background:var(--blue)}.tile.three{background:#f7d2aa}.tile.four{background:var(--ink);color:white;grid-column:span 2;display:grid;grid-template-columns:1fr 1fr;gap:24px}.tile.four img{height:100%;min-height:0;object-position:center}.journey{background:#f0efe7;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.tabs{display:flex;gap:9px;flex-wrap:wrap;margin-bottom:30px}.tabs button{font-size:15px;padding:10px 18px;border:1px solid var(--ink);border-radius:30px;transition:.2s}.tabs button[aria-pressed=true]{background:var(--ink);color:white}.tabs button:hover{background:var(--acid);color:var(--ink)}.archive{display:grid;grid-template-columns:1fr 1fr;gap:18px}.event{min-height:290px;background:white;position:relative;display:flex;flex-direction:column;overflow:hidden;border:1px solid var(--line)}.event.featured{grid-column:span 2;display:grid;grid-template-columns:1fr 1.15fr}.event .im{min-height:180px;height:255px;overflow:hidden;background:#deded5;position:relative;cursor:zoom-in}.event.featured .im{height:100%;min-height:310px;order:2}.event .im img{width:100%;height:100%;transition:transform .35s}.event:hover .im img{transform:scale(1.035)}.event.doc .im img{object-fit:contain;padding:15px;background:#e6e4dc}.event .content{padding:24px 26px 27px;display:flex;flex:1;flex-direction:column;justify-content:center;gap:8px}.event.featured .content{padding:40px}.event time{font-weight:900;display:block;font-size:29px;letter-spacing:-1.4px;color:#b73e25;line-height:1}.event h3{font-size:25px;line-height:1.25;letter-spacing:-.035em}.event p{color:#4b4c48;font-size:16px}.event .caption{font-size:13px;color:#5d5f55;margin-top:3px}.event .note{display:inline-block;background:var(--acid);font-size:13px;font-weight:800;padding:3px 10px;align-self:flex-start}.event .noimage{background:var(--acid);min-height:190px;display:grid;align-content:center;justify-content:center;padding:22px;text-align:center}.noimage b{font-size:68px;line-height:1;letter-spacing:-.08em}.noimage span{font-size:14px;font-weight:700}.archive-footer{display:flex;justify-content:space-between;align-items:center;margin-top:25px;font-size:14px;color:#4e5047}.text-btn{font-weight:800;border-bottom:2px solid var(--ink);padding:3px 0}.people-photo{display:grid;grid-template-columns:1.25fr .75fr;gap:16px;margin-bottom:30px}.people-photo figure{margin:0;background:white}.people-photo img{height:350px}.people-photo figure:nth-child(2) img{height:350px}.people-photo figcaption{padding:12px 14px;font-size:14px;font-weight:650}.people-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.person{border-top:3px solid var(--ink);padding:18px 12px 15px 0;min-width:0;display:flex;flex-direction:column;gap:8px;text-align:left;transition:transform .2s}.person:hover{transform:translateY(-4px)}.person .initial{width:56px;height:56px;background:var(--acid);display:grid;place-items:center;font-size:19px;font-weight:900;border-radius:50% 44% 55% 47%}.person:nth-child(2) .initial{background:var(--blue)}.person:nth-child(3) .initial{background:#f8c4aa}.person:nth-child(4) .initial{background:#f5dc76}.person h3{font-size:23px;line-height:1.2;letter-spacing:-.03em}.person .role{font-size:14px;font-weight:750;color:#4f504b}.person p{font-size:15px;line-height:1.6}.person .more{font-weight:800;font-size:14px;margin-top:8px;text-decoration:underline;text-underline-offset:4px}.network{background:var(--acid);border-block:1px solid var(--ink)}.network-grid{display:grid;grid-template-columns:1fr 1.15fr;gap:50px;align-items:center}.network h2{margin:13px 0 20px}.network p{font-size:18px;max-width:480px}.network-images{display:grid;grid-template-columns:1fr 1fr;gap:8px;transform:rotate(-1deg)}.network-images img{height:205px;object-fit:cover}.network-images img:first-child{grid-column:span 2;height:245px}.network-list{display:flex;flex-wrap:wrap;gap:7px;margin-top:24px}.network-list span{border:1px solid var(--ink);padding:6px 12px;border-radius:24px;font-size:14px;font-weight:700} .legacy-footer{background:var(--ink);color:white;padding:48px 0} .legacy-footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:22px;flex-wrap:wrap}footer strong{font-size:32px;line-height:1.1;letter-spacing:-.04em}footer p{font-size:14px;margin-top:12px;color:#c8c9bf}footer a{border:1px solid white;padding:11px 20px;border-radius:30px}.modal{border:none;max-width:min(920px,92vw);max-height:90vh;padding:0;background:var(--paper);color:var(--ink);box-shadow:0 20px 80px #0006}.modal::backdrop{background:#171a19ba}.modal img{max-height:70vh;object-fit:contain;background:#222}.modal-content{padding:22px 30px 35px}.modal-content h3{font-size:30px;line-height:1.1;margin-bottom:12px}.modal-content p{font-size:17px;white-space:pre-line}.close{position:absolute;right:10px;top:10px;font-size:26px;width:44px;height:44px;background:var(--paper);border:1px solid var(--ink);border-radius:50%;line-height:1;z-index:2}.hidden{display:none!important}.skip{position:absolute;top:-100px}.skip:focus{top:5px;background:white;color:black;padding:10px;z-index:100}.fade{animation:fade .35s ease}@keyframes fade{from{opacity:.4;transform:translateY(5px)}to{opacity:1;transform:none}}
+@media(max-width:900px){.hero{grid-template-columns:1fr 1fr;gap:22px}h1{font-size:clamp(44px,6.4vw,62px)}.nav{padding:16px 20px}.wrap{padding:0 20px}.links{gap:15px}.home{display:none}.section{padding:65px 0}.head{align-items:start;flex-direction:column}.manifesto-grid{grid-template-columns:1fr 1fr;grid-template-rows:auto}.tile.one,.tile.four{grid-column:span 2}.tile.one img,.tile.four img{min-height:160px}.people-grid{grid-template-columns:1fr 1fr}.people-photo img,.people-photo figure:nth-child(2) img{height:260px}.network-grid{gap:26px}.network-images img{height:130px}.network-images img:first-child{height:190px}}
+@media(max-width:620px){.nav{padding:14px 16px;gap:15px}.brand small{display:none}.brand b{font-size:18px}.mark{width:30px;height:30px}.links{gap:13px;overflow:auto;white-space:nowrap;font-size:12px}.links a:last-child{display:none}.wrap{padding:0 16px}.hero{padding:35px 0 35px;grid-template-columns:1fr}.hero-visual{margin-top:20px;padding:0 6px 38px}.hero-visual .photo{height:350px}h1{font-size:clamp(49px,10.8vw,67px)}.hero-visual .stamp{right:0;width:82px;height:82px;font-size:13px}.hero .desc{font-size:16px}.stripe .wrap{display:block}.stripe span{display:block;margin-top:5px}.section{padding:55px 0}.head{margin-bottom:25px}.head p{font-size:16px}.manifesto-grid{gap:10px;display:block}.tile{margin-bottom:10px;min-height:auto;padding:23px}.tile.one,.tile.four{display:block}.tile.one img,.tile.four img{height:180px;margin-top:20px}.tile h3{font-size:35px}.archive{grid-template-columns:1fr;gap:12px}.event.featured{grid-column:auto;display:flex}.event.featured .im{order:0;height:225px;min-height:0}.event .im{height:220px}.event.featured .content,.event .content{padding:24px}.archive-footer{gap:10px}.people-photo{display:block}.people-photo figure{margin-bottom:10px}.people-photo img,.people-photo figure:nth-child(2) img{height:230px}.people-grid{gap:18px}.person h3{font-size:20px}.person p{font-size:14px}.network-grid{grid-template-columns:1fr}.network-images img{height:130px}.network-images img:first-child{height:200px}.network p{font-size:16px}.modal-content{padding:20px}.modal-content h3{padding-right:35px}.tabs button{font-size:14px;padding:8px 12px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation:none!important;transition:none!important}}
+
+/* Litchee.site visual system */
+@font-face{font-family:"Alibaba PuHuiTi";src:url("fonts/Alibaba-PuHuiTi-Medium.ttf") format("truetype");font-style:normal;font-weight:500;font-display:swap}
+:root{--ink:#24302a;--paper:#f8f5ee;--white:#fffdfa;--red:#bd3439;--muted:#68786f;--sage:#e5ece3;--line:rgba(51,68,58,.16);--acid:#e5ece3;--orange:#bd3439;--blue:#dce8e1;--max:1440px}
+body{font-family:"Alibaba PuHuiTi","PingFang SC","Microsoft YaHei",Arial,sans-serif;font-weight:500;line-height:1.75}
+header{background:#f8f5eef5;border-bottom:1px solid var(--line);backdrop-filter:blur(15px)}
+.nav{height:88px;padding:18px 34px;max-width:none}
+.brand{display:block}.brand img{width:auto;height:40px;object-fit:contain}.links{font-size:14px;font-weight:500;gap:30px}.links a:hover{color:var(--red)}
+.home{border:1px solid rgba(44,58,50,.14);background:rgba(255,255,255,.5);font-weight:500;color:var(--ink);padding:9px 18px}
+.wrap{padding:0 7vw;max-width:var(--max)}
+main>div.wrap:first-child{max-width:none;background:linear-gradient(118deg,#f3ede2 0%,#e8eee4 54%,#dce8e1 100%)}
+.hero{padding:76px 0 76px;gap:clamp(28px,5vw,80px);grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);min-height:calc(78svh - 88px)}
+.eyebrow{color:var(--red);font-size:13px;font-weight:500;letter-spacing:.15em}.eyebrow:before{display:none}
+h1{font-size:clamp(47px,5.35vw,76px);font-weight:500;line-height:1.03;letter-spacing:-.05em;margin:20px 0 12px;color:var(--ink)}
+.hero-rule{width:48px;height:3px;background:var(--red);margin:24px 0 28px}.hero .lead{font-weight:500;font-size:clamp(21px,2.2vw,30px);line-height:1.45;color:var(--ink)}
+.hero .desc{font-size:17px;line-height:1.8;color:#52645a}
+.hero-visual{padding:0;position:relative}.hero-visual .photo{transform:none;box-shadow:none;border-radius:20px;height:clamp(340px,36vw,540px);object-position:center}.hero-visual .cap{position:static;background:transparent;transform:none;box-shadow:none;padding:10px 2px;font-weight:500;color:#68786f;font-size:13px}
+.stripe{padding:0;background:var(--paper);color:var(--ink);border-bottom:1px solid var(--line)}
+.stripe .wrap{display:grid;grid-template-columns:1fr 1fr 2fr;justify-content:stretch;gap:0}.stripe .wrap>div{border-left:1px solid var(--line);padding:28px 24px;min-height:112px;display:flex;flex-direction:column;justify-content:center}.stripe .wrap>div:last-child{border-right:1px solid var(--line)}.stripe strong{color:var(--red);font-weight:500;font-size:clamp(25px,3.3vw,46px);line-height:1.15;letter-spacing:-.035em}.stripe span{margin-top:8px;font-size:14px;letter-spacing:0;color:var(--muted)}
+.section{padding:clamp(65px,8vw,110px) 0;scroll-margin-top:88px}.head{margin-bottom:38px;align-items:flex-end;gap:45px}.head h2,h2{font-weight:500;font-size:clamp(37px,4.4vw,64px);line-height:1.12;letter-spacing:-.035em}.head p{max-width:465px;color:var(--muted);font-size:17px;line-height:1.8}.head .eyebrow{margin-bottom:13px}
+.manifesto-grid{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:auto auto;gap:0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.tile{min-height:245px;padding:30px 30px 30px 0;border-bottom:1px solid var(--line);background:transparent!important;color:var(--ink)!important;overflow:visible;display:block!important;grid-column:auto!important}
+.tile:nth-child(even){border-left:1px solid var(--line);padding:30px 0 30px 30px}.tile:nth-child(n+3){border-bottom:0}.tile h3{font-weight:500;font-size:clamp(28px,3vw,43px);line-height:1.1;letter-spacing:-.035em;color:var(--red);margin-bottom:16px}.tile h3 br{display:none}.tile p{color:#52645a;font-size:16px;max-width:100%;line-height:1.8}.tile .zh{font-weight:500;color:var(--ink);font-size:19px;margin-bottom:6px}
+.tile.one,.tile.four{display:grid!important;grid-template-columns:1fr .85fr;gap:16px;align-items:center}.tile.one img,.tile.four img{height:170px;object-fit:cover;transform:none;border:0;border-radius:10px}
+.journey{background:#eef1e9;border-color:var(--line)}.tabs{gap:0;border-bottom:1px solid var(--line);flex-wrap:nowrap;margin-bottom:28px}.tabs button{flex:1;text-align:left;padding:16px 12px 14px;line-height:1.5;border:0;border-radius:0;border-top:3px solid transparent;color:#52645a;font-size:15px;transition:background .2s}.tabs button[aria-pressed=true]{border-top-color:var(--red);background:#ffffffa6;color:var(--red)}.tabs button:hover{background:#ffffff6b;color:var(--red)}
+.archive{gap:24px 32px}.event{border:0;border-bottom:1px solid var(--line);background:transparent;min-height:0}.event.featured{grid-template-columns:1fr 1fr;background:#e2e9df;gap:28px;align-items:center;min-height:240px;padding:26px}.event .content{padding:20px 0 25px;justify-content:flex-start;gap:9px}.event.featured .content{padding:18px}.event .im{height:clamp(190px,22vw,290px);border-radius:10px;background:#e4e8e1}.event.featured .im{height:240px;min-height:0}.event time{font-size:32px;font-weight:500;color:var(--red);letter-spacing:-.025em}.event h3{font-size:23px;line-height:1.35;font-weight:500;color:var(--ink)}.event p{font-size:16px;color:#52645a}.event .caption{color:#68786f}.event .noimage{background:#e2e9df;border-right:1px solid var(--line);min-height:150px;color:var(--red)}.noimage b{font-size:50px;font-weight:500;letter-spacing:-.04em}.noimage span{color:#68786f;font-size:14px;font-weight:500}.event .note{background:none;color:var(--red)}.event.doc .im img{background:#e5e9e1}.text-btn{color:var(--red);border-bottom:1px solid var(--red);font-weight:500}
+.people-photo{gap:24px}.people-photo figure{background:transparent}.people-photo img,.people-photo figure:nth-child(2) img{border-radius:12px;height:300px}.people-photo figcaption{color:var(--muted);padding:12px 0;font-weight:500}.people-grid{gap:22px}.person{border-top:1px solid var(--line);padding:20px 0;gap:10px}.person:hover{transform:none}.person .initial{height:42px;width:42px;border-radius:50%;background:#e5ece3!important;font-size:15px;font-weight:500;color:var(--red)}.person h3{font-size:22px;font-weight:500;line-height:1.25}.person .role{color:var(--red);font-weight:500}.person p{color:#52645a;font-size:15px}.person .more{color:var(--red);font-weight:500}
+.network{background:#e5ece3;border-block:1px solid var(--line)}.network-images{transform:none;gap:10px}.network-images img{border-radius:12px}.network-list span{border:1px solid var(--line);color:#52645a;font-weight:500}.network p{color:#52645a}.network-grid{gap:55px}
+ .legacy-footer{background:var(--ink);border-top:8px solid var(--red);color:white}footer strong{font-weight:500}footer a{font-weight:500}
+.modal{border-radius:14px}.close{font-weight:500}.modal-content h3{font-weight:500}.modal-content p{color:#52645a}
+@media(max-width:900px){.head{align-items:flex-start;gap:18px}.wrap{padding:0 5vw}.nav{padding:18px 20px}.links{gap:15px}.hero{padding:55px 0;gap:25px}.hero h1{font-size:clamp(41px,5.2vw,62px)}.hero-visual .photo{height:350px}.tile.one,.tile.four{grid-template-columns:1fr}.tile.one img,.tile.four img{height:150px}.tile h3{font-size:30px}.network-grid{gap:28px}.people-photo img,.people-photo figure:nth-child(2) img{height:250px}}
+@media(max-width:620px){.wrap{padding:0 5vw}.nav{height:72px;padding:10px 4vw;gap:12px}.brand img{height:30px;max-width:110px;object-fit:contain}.links{gap:12px;font-size:12px}.hero{grid-template-columns:1fr;padding:40px 0 30px;min-height:auto}.hero h1{font-size:clamp(45px,10vw,62px);line-height:1.03}.hero-visual{margin-top:0}.hero-visual .photo{height:300px;border-radius:12px}.hero-rule{margin:18px 0}.stripe .wrap{display:grid;grid-template-columns:1fr 1fr}.stripe .wrap>div{min-height:90px;padding:18px 10px}.stripe .wrap>div:nth-child(2){border-right:1px solid var(--line)}.stripe .wrap>div:last-child{grid-column:span 2;border-top:1px solid var(--line)}.stripe strong{font-size:28px}.stripe span{font-size:13px}.head{gap:13px;align-items:flex-start}.section{scroll-margin-top:72px}.manifesto-grid{grid-template-columns:1fr}.tile,.tile:nth-child(even){min-height:0;padding:23px 0;border-left:0;border-bottom:1px solid var(--line)}.tile:nth-child(3){border-bottom:1px solid var(--line)}.tile:last-child{border-bottom:0}.tile.one,.tile.four{grid-template-columns:1fr}.tile.one img,.tile.four img{height:180px;margin-top:0}.tile .zh{font-size:18px}.tabs{display:grid;grid-template-columns:1fr 1fr;gap:0}.tabs button{font-size:14px;padding:10px 8px}.archive{gap:15px}.event.featured{display:flex;padding:15px;gap:10px}.event.featured .content{padding:12px 4px}.event.featured .im{height:220px}.event .noimage{min-height:120px;border-right:0}.event .im{height:230px}.event .content{padding:15px 0 20px}.people-photo img,.people-photo figure:nth-child(2) img{height:220px}.people-grid{gap:15px}.person h3{font-size:19px}.network-grid{grid-template-columns:1fr}.network-images img{height:140px}.network-images img:first-child{height:190px}}
+.learners-nav {
+  position: absolute;
+  z-index: 10;
+  inset: 0 0 auto;
+  height: 88px;
+  padding: 18px 34px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.learners-brand img { display: block; width: auto; height: 40px; }
+.back-home { padding: 11px 16px; border: 1px solid rgba(44,58,50,.14); border-radius: 24px; color: var(--lp-ink); background: rgba(255,255,255,.5); text-decoration: none; font-size: 10px; }
+.back-home span { margin-left: 14px; color: var(--lp-red); }
+
+
+.site-contact-footer {
+  position: relative;
+  z-index: 15;
+  display: grid;
+  grid-template-columns: minmax(240px, 1fr) minmax(320px, 1.15fr) minmax(300px, 1fr);
+  gap: clamp(38px, 5vw, 84px);
+  padding: clamp(54px, 6vw, 92px) clamp(28px, 5vw, 82px) 28px;
+  color: #fff;
+  background: var(--ink);
+  border-top: 8px solid var(--red-dark);
+}
+.contact-footer-heading p,
+.contact-footer-accounts h3,
+.contact-footer-links h3 {
+  margin: 0;
+  color: #f7a2a8;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: .15em;
+}
+.contact-footer-heading h2 {
+  max-width: 380px;
+  margin: 18px 0 14px;
+  font-size: clamp(34px, 3.5vw, 58px);
+  font-weight: 500;
+  line-height: 1.05;
+  letter-spacing: -.035em;
+}
+.contact-footer-heading > span {
+  display: block;
+  max-width: 320px;
+  color: #bfc9c3;
+  font-size: 14px;
+  line-height: 1.7;
+}
+.contact-qr-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+  margin-top: 18px;
+}
+.contact-qr-grid figure { margin: 0; min-width: 0; }
+.contact-qr-grid img {
+  display: block;
+  width: min(100%, 148px);
+  height: auto;
+  aspect-ratio: 1;
+  background: #fff;
+}
+.contact-qr-grid figcaption {
+  margin-top: 10px;
+  color: #e7ece9;
+  font-size: 12px;
+  line-height: 1.4;
+}
+.contact-social-list { margin-top: 17px; border-top: 1px solid rgba(255,255,255,.18); }
+.contact-social-list a,
+.contact-social-item {
+  position: relative;
+  display: grid;
+  grid-template-columns: 80px 1fr 18px;
+  gap: 12px;
+  align-items: center;
+  min-height: 66px;
+  color: #fff;
+  text-decoration: none;
+  border-bottom: 1px solid rgba(255,255,255,.18);
+}
+.contact-social-list a > span,
+.contact-social-item > span { color: #bfc9c3; font-size: 12px; }
+.contact-social-list a strong,
+.contact-social-item strong { overflow-wrap: anywhere; font-size: 13px; font-weight: 500; }
+.contact-social-list a em,
+.contact-social-item em { color: #f7a2a8; font-size: 19px; font-style: normal; transition: transform .2s ease; }
+.contact-social-list a:hover em,
+.contact-social-list a:focus-visible em { transform: translate(3px, -3px); }
+.contact-footer-bottom {
+  grid-column: 1 / -1;
+  display: flex;
+  justify-content: space-between;
+  padding-top: 24px;
+  color: #929f98;
+  font-size: 10px;
+  border-top: 1px solid rgba(255,255,255,.14);
+}
+.contact-footer-bottom a { color: inherit; text-decoration: none; }
+
+
+.learners-nav{position:absolute;inset:0 0 auto;top:0;background:transparent;backdrop-filter:none;border:0}
+.learners-brand{flex:0 0 auto;color:inherit;text-decoration:none}
+.learners-nav .back-home{color:#29372f;white-space:nowrap}
+.learners-nav .back-home span{color:#bd3439}
+.hero{padding-top:calc(88px + 65px)}
+.about-section-nav{background:#f8f5ee;border-bottom:1px solid var(--line)}
+.about-section-nav .wrap{display:flex;gap:0;justify-content:space-between}
+.about-section-nav a{flex:1;text-align:center;padding:18px 8px;line-height:1.5;font-size:14px;border-bottom:2px solid transparent;color:#52645a}
+.about-section-nav a:hover,.about-section-nav a:focus-visible{color:#bd3439;border-bottom-color:#bd3439}
+.site-contact-footer{font-family:"Alibaba PuHuiTi","PingFang SC","Microsoft YaHei",Arial,sans-serif}
+.site-contact-footer a{border:0;border-radius:0;padding:0;box-shadow:none;}
+.site-contact-footer .contact-social-list a{border-bottom:1px solid rgba(255,255,255,.18)}
+.site-contact-footer strong{letter-spacing:normal;line-height:1.5}
+@media(max-width:1050px){.site-contact-footer{grid-template-columns:1fr;gap:42px;padding:48px 22px 24px}.contact-footer-heading h2{font-size:42px}.contact-qr-grid{max-width:360px}.contact-qr-grid img{width:min(100%,138px)}.contact-social-list a,.contact-social-item{grid-template-columns:72px 1fr 18px}.contact-footer-bottom{margin-top:2px}}
+@media(max-width:900px){.hero{padding-top:145px}}
+@media(max-width:620px){.learners-nav{height:70px;padding:13px 16px}.learners-brand img{height:32px}.learners-nav .back-home{padding:9px 12px;font-size:10px}.hero{padding-top:105px}.about-section-nav a{font-size:12px;padding:14px 3px;white-space:nowrap}}
+
+.hero h1 { font-weight:500; line-height:1.03; letter-spacing:-.045em; }
+.hero h1 .hero-slogan { display:block; margin-top:15px; color:var(--red); font-size:.50em; letter-spacing:-.025em; line-height:1.2; }
+.hero-visual .photo { display:block; width:100%; height:auto; aspect-ratio:3/2; object-fit:contain; object-position:center; border-radius:20px; }
+@media (max-width:620px) { .hero-visual .photo { height:auto; border-radius:12px; } .hero h1 .hero-slogan{font-size:.56em;} }
+ 
+.stripe .wrap { grid-template-columns:repeat(4,minmax(0,1fr)); }
+.stripe strong { font-size:clamp(28px,3.3vw,46px); }
+.stripe .wrap>div { padding:28px 24px; }
+@media(max-width:800px) { .stripe .wrap { grid-template-columns:repeat(2,minmax(0,1fr)); } .stripe .wrap>div { padding:18px 12px; min-height:100px; } .stripe .wrap>div:nth-child(2n) { border-right:1px solid var(--line); } .stripe .wrap>div:nth-child(n+3) { border-top:1px solid var(--line); } .stripe .wrap>div:last-child { grid-column:auto; } .stripe strong { font-size:32px; } }
+
+.manifesto-illustrated{grid-template-columns:repeat(4,minmax(0,1fr));grid-template-rows:auto;gap:0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.manifesto-illustrated .tile{padding:24px 22px 28px;min-height:0;display:flex!important;flex-direction:column;gap:18px;border:0;border-right:1px solid var(--line);align-items:stretch}
+.manifesto-illustrated .tile:first-child{padding-left:0}.manifesto-illustrated .tile:last-child{padding-right:0;border-right:0}
+.manifesto-illustrated .tile h3{font-size:clamp(25px,2.45vw,37px);font-weight:500;line-height:1.14;white-space:nowrap;margin-bottom:13px}
+.manifesto-illustrated .tile .zh{font-size:18px;line-height:1.5;min-height:54px}
+.manifesto-illustrated .tile p{font-size:15px;line-height:1.75}
+.belief-art{margin:0;display:grid;place-items:center;aspect-ratio:3/2;max-width:100%;overflow:hidden}
+.belief-art img{display:block;object-fit:contain;width:100%;height:100%;max-height:215px}
+@media(min-width:1061px){.belief-art{height:clamp(130px,13vw,190px);aspect-ratio:auto}.belief-art img{width:100%;height:100%;max-width:100%;object-fit:contain}.manifesto-illustrated .tile h3{white-space:normal}}
+@media(max-width:1060px){.manifesto-illustrated{grid-template-columns:1fr 1fr}.manifesto-illustrated .tile{padding:24px 24px 28px!important;border-bottom:1px solid var(--line)}.manifesto-illustrated .tile:nth-child(odd){padding-left:0!important}.manifesto-illustrated .tile:nth-child(even){border-right:0;padding-right:0!important}.manifesto-illustrated .tile:nth-child(n+3){border-bottom:0}.manifesto-illustrated .tile .zh{min-height:0}.belief-art{max-width:270px;width:100%;margin:auto}}
+@media(max-width:620px){.manifesto-illustrated{grid-template-columns:1fr}.manifesto-illustrated .tile{padding:20px 0 26px!important;border:0!important;border-bottom:1px solid var(--line)!important}.manifesto-illustrated .tile:last-child{border-bottom:0!important}.belief-art{max-width:250px}.manifesto-illustrated .tile h3{font-size:32px}}
+
+.manifesto-map{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.2fr) minmax(0,1fr);grid-template-rows:1fr 1fr;gap:28px 0;isolation:isolate;min-height:clamp(465px,42vw,600px);padding:10px 0 16px;align-items:start}
+.manifesto-map-art{grid-column:2;grid-row:1/3;align-self:center;justify-self:center;width:104%;max-width:none;margin:0;position:relative;z-index:0;pointer-events:none}
+.manifesto-map-art img{width:100%;height:auto;object-fit:contain;display:block}
+.manifesto-note{position:relative;z-index:1;padding:clamp(16px,1.7vw,25px);border-radius:12px;box-shadow:0 7px 20px #253b2920;color:var(--ink);max-width:100%;min-width:0}
+.manifesto-note h3{font-size:clamp(25px,2.8vw,38px);line-height:1.07;letter-spacing:-.045em;color:var(--red);font-weight:500;margin:0 0 12px}
+.manifesto-note p{font-size:clamp(14px,1.15vw,16px);line-height:1.72;color:#36473f;margin:0}
+.manifesto-note .zh{font-size:clamp(16px,1.4vw,19px);font-weight:600;color:var(--ink);line-height:1.48;margin:0 0 9px}
+.note-see{grid-column:1;grid-row:1;background:#f4e3d8;align-self:start}
+.note-make{grid-column:3;grid-row:1;background:#f4e8c9;align-self:start}
+.note-connect{grid-column:1;grid-row:2;background:#dfe7ed;align-self:end}
+.note-good{grid-column:3;grid-row:2;background:#e1e9d9;align-self:end}
+@media(min-width:901px) and (max-width:1100px){.manifesto-map{grid-template-columns:minmax(0,1fr) minmax(0,2fr) minmax(0,1fr)}.manifesto-map-art{width:104%}}
+@media(max-width:900px){.manifesto-map{grid-template-columns:1fr 1fr;grid-template-rows:auto auto auto;gap:16px;min-height:0;padding-top:0}.manifesto-map-art{grid-column:1/-1;grid-row:1;width:min(100%,580px)}.manifesto-note{align-self:stretch;padding:22px}.note-see{grid-column:1;grid-row:2}.note-make{grid-column:2;grid-row:2}.note-connect{grid-column:1;grid-row:3}.note-good{grid-column:2;grid-row:3}}
+@media(max-width:520px){.manifesto-map{display:flex;flex-direction:column;gap:12px}.manifesto-map-art{width:100%}.manifesto-note{width:100%;padding:20px}.manifesto-note h3{font-size:29px}}
+
+
+.manifesto-map-art{width:88%;max-width:410px}
+.manifesto-map-art img{filter:none}
+@media(min-width:901px) and (max-width:1100px){.manifesto-map-art{width:88%}}
+@media(max-width:900px){.manifesto-map-art{width:min(76%,340px)}}
+@media(max-width:520px){.manifesto-map-art{width:min(74%,280px);align-self:center}}
+
+
+.manifesto-flip-map{--cut:clamp(170px,19vw,245px);--tile-height:clamp(247px,23vw,305px);display:grid;grid-template-columns:1fr 1fr;grid-template-rows:repeat(2,var(--tile-height));gap:12px;min-height:0;padding:0;align-items:stretch;isolation:isolate;position:relative}
+.manifesto-flip-map .manifesto-map-art{grid-column:auto;grid-row:auto;position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:clamp(370px,44vw,570px);max-width:none;z-index:2;pointer-events:none;margin:0}
+.manifesto-flip-map .manifesto-note{max-width:none;width:100%;min-height:0;padding:0;border:0;border-radius:18px;box-shadow:none;background:none;align-self:stretch;overflow:visible;z-index:1;--tone:#f4e3d8;--cx:100%;--cy:100%}
+.manifesto-flip-map .note-see{grid-column:1;grid-row:1;--tone:#f4e3d8;--cx:100%;--cy:100%}
+.manifesto-flip-map .note-make{grid-column:2;grid-row:1;--tone:#f4e8c9;--cx:0%;--cy:100%}
+.manifesto-flip-map .note-connect{grid-column:1;grid-row:2;--tone:#dfe7ed;--cx:100%;--cy:0%}
+.manifesto-flip-map .note-good{grid-column:2;grid-row:2;--tone:#e1e9d9;--cx:0%;--cy:0%}
+.belief-flip{position:relative;display:block;width:100%;height:100%;padding:0;border:0;border-radius:18px;background:none;text-align:left;cursor:pointer;perspective:1000px;-webkit-mask-image:radial-gradient(circle at var(--cx) var(--cy),transparent 0 var(--cut),#000 calc(var(--cut) + 1px));mask-image:radial-gradient(circle at var(--cx) var(--cy),transparent 0 var(--cut),#000 calc(var(--cut) + 1px))}
+.belief-flip-inner{position:relative;display:block;width:100%;height:100%;transform-style:preserve-3d;transition:transform .56s cubic-bezier(.2,.7,.25,1);will-change:transform}
+.belief-face{position:absolute;inset:0;display:flex;align-items:center;padding:24px;border-radius:18px;background:var(--tone);backface-visibility:hidden;-webkit-backface-visibility:hidden;overflow:hidden}
+.belief-back{transform:rotateY(180deg)}
+.belief-content{display:flex;flex-direction:column;gap:9px;width:calc(100% - var(--cut) + 20px);max-width:100%;min-width:0;justify-content:center}
+.note-make .belief-face,.note-good .belief-face{justify-content:flex-end}
+.belief-front .belief-content{align-items:center;text-align:center}
+.belief-word{font-size:clamp(34px,4.5vw,64px);line-height:1.02;letter-spacing:-.045em;font-weight:600;color:var(--red);overflow-wrap:normal}
+.note-good .belief-word{font-size:clamp(29px,3.5vw,53px)}
+.belief-zh{font-size:clamp(16px,1.5vw,20px);font-weight:600;line-height:1.45;color:var(--ink)}
+.belief-description{font-size:clamp(14px,1.18vw,17px);line-height:1.65;color:#36473f}
+.belief-flip[aria-pressed="true"] .belief-flip-inner{transform:rotateY(180deg)}
+@media(hover:hover){.belief-flip:hover .belief-flip-inner{transform:rotateY(180deg)}}
+.belief-flip:focus-visible .belief-face{box-shadow:inset 0 0 0 2px var(--red)}
+@media(prefers-reduced-motion:reduce){.belief-flip-inner{transition:none}}
+@media(max-width:900px){.manifesto-flip-map{grid-template-columns:1fr 1fr;grid-template-rows:auto repeat(2,minmax(230px,auto));gap:14px}.manifesto-flip-map .manifesto-map-art{position:relative;left:auto;top:auto;transform:none;grid-column:1/-1;grid-row:1;width:min(80%,370px);justify-self:center}.manifesto-flip-map .note-see{grid-column:1;grid-row:2}.manifesto-flip-map .note-make{grid-column:2;grid-row:2}.manifesto-flip-map .note-connect{grid-column:1;grid-row:3}.manifesto-flip-map .note-good{grid-column:2;grid-row:3}.belief-flip{mask-image:none;-webkit-mask-image:none;min-height:230px}.belief-face{padding:22px;justify-content:center!important}.belief-content{width:100%}.belief-word{font-size:39px}.note-good .belief-word{font-size:34px}}
+@media(max-width:520px){.manifesto-flip-map{display:grid;grid-template-columns:1fr;grid-template-rows:auto repeat(4,220px);gap:12px}.manifesto-flip-map .manifesto-map-art{grid-column:1;grid-row:1;width:min(78%,300px)}.manifesto-flip-map .note-see{grid-column:1;grid-row:2}.manifesto-flip-map .note-make{grid-column:1;grid-row:3}.manifesto-flip-map .note-connect{grid-column:1;grid-row:4}.manifesto-flip-map .note-good{grid-column:1;grid-row:5}.belief-flip{min-height:0}}
+
+
+.belief-back{font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei","Noto Sans SC",Arial,sans-serif;font-weight:400}
+.belief-back .belief-content{gap:12px}
+.belief-back .belief-zh{font-size:clamp(17px,1.55vw,21px);font-weight:500;letter-spacing:.015em;line-height:1.5;color:var(--back-accent)}
+.belief-back .belief-description{font-size:clamp(14px,1.22vw,16px);font-weight:400;line-height:1.8;letter-spacing:.025em;color:#555d57}
+.manifesto-flip-map .note-see{--back-accent:#9b5747}
+.manifesto-flip-map .note-make{--back-accent:#90703a}
+.manifesto-flip-map .note-connect{--back-accent:#4d6d84}
+.manifesto-flip-map .note-good{--back-accent:#537048}
+
+
+.journey-tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+.journey-tabs button{display:flex;flex-direction:column;gap:5px;align-items:flex-start;justify-content:center;padding:17px 16px 16px;min-width:0}
+.journey-period{font-size:13px;line-height:1.45;color:inherit}
+.journey-name{font-size:clamp(15px,1.6vw,21px);font-weight:500;line-height:1.25;color:inherit}
+@media(max-width:620px){.journey-tabs{grid-template-columns:1fr}.journey-tabs button{padding:12px 10px;border-top:0;border-left:3px solid transparent}.journey-tabs button[aria-pressed=true]{border-left-color:var(--red)}.journey-name{font-size:17px}}
+
+
+#journey .archive{display:block}
+.chapter{display:grid;grid-template-columns:minmax(0,.84fr) minmax(0,1.16fr);gap:clamp(28px,5vw,68px);align-items:center;padding:28px 0 10px}
+.chapter-intro h3{font-size:clamp(26px,3vw,40px);font-weight:500;line-height:1.32;letter-spacing:-.025em;color:var(--ink);margin:0 0 20px}
+.chapter-intro p{font-size:clamp(16px,1.35vw,19px);line-height:1.9;color:#52645a;margin:0}
+.chapter-gallery{display:grid;grid-template-columns:1.15fr 1fr;grid-template-rows:repeat(2,minmax(110px,1fr));aspect-ratio:1.6;gap:10px;min-width:0}
+.chapter-photo{overflow:hidden;border:0;padding:0;border-radius:10px;background:#e1e7df;cursor:zoom-in;position:relative;min-height:0;min-width:0}
+.chapter-photo:first-child{grid-row:1/3}
+.chapter-photo img{height:100%;width:100%;object-fit:cover;transition:transform .25s}
+.chapter-photo:hover img{transform:scale(1.025)}
+.chapter-document img{object-fit:contain;padding:8px}
+@media(max-width:750px){.chapter{grid-template-columns:1fr;gap:22px;padding-top:12px}.chapter-gallery{aspect-ratio:1.5}.chapter-intro h3{margin-bottom:12px}}
+
+
+.chapter-volume-grid{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;gap:7px;padding:7px;cursor:default;background:#e1e7df}
+.chapter-volume-grid button{padding:0;border:0;border-radius:4px;min-width:0;min-height:0;overflow:hidden;background:none;cursor:zoom-in}
+.chapter-volume-grid img{height:100%;width:100%;object-fit:contain;transition:transform .25s}
+.chapter-volume-grid:hover img{transform:none}
+.chapter-volume-grid button:hover img{transform:scale(1.035)}
+
+
+.chapter-research{display:flex;flex-direction:column;align-items:stretch;gap:22px;padding-top:20px}
+.chapter-research .chapter-intro{display:grid;grid-template-columns:minmax(0,.88fr) minmax(0,1.12fr);gap:26px;align-items:center}
+.chapter-research .chapter-intro h3{font-size:clamp(24px,2.6vw,35px);margin:0;max-width:100%;text-wrap:balance}
+.chapter-research .chapter-intro p{font-size:16px;line-height:1.8}
+.research-evidence{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.research-track{min-width:0;padding:18px 18px 16px;border-radius:12px;background:#e7e9df;display:flex;flex-direction:column}
+.international-track{background:#e2e8e6}
+.research-track h4{font-size:clamp(18px,1.9vw,24px);font-weight:500;line-height:1.35;color:var(--ink);margin:0 0 4px}
+.research-outcome{font-size:14px;color:#53645b;line-height:1.6;margin:0 0 14px}
+.research-visuals{display:grid;gap:9px;align-items:stretch;height:clamp(120px,15vw,190px);margin-top:auto}
+.national-track .research-visuals{grid-template-columns:repeat(4,minmax(0,1fr))}
+.international-track .research-visuals{grid-template-columns:repeat(2,minmax(0,1fr))}
+.research-visuals button{display:block;padding:0;overflow:hidden;min-width:0;min-height:0;border:0;background:transparent;cursor:zoom-in}
+.research-visuals img{width:100%;height:100%;object-fit:contain;display:block;transition:transform .2s}
+.research-visuals button:hover img{transform:scale(1.035)}
+.research-direction{border-top:1px solid #81918535;padding:15px 8px 0;display:flex;flex-wrap:wrap;gap:8px 18px;align-items:baseline;justify-content:center;color:#52645a}
+.research-direction span{font-size:14px;color:#65746b}
+.research-direction strong{font-size:clamp(17px,1.8vw,23px);color:var(--red);font-weight:500}
+@media(max-width:750px){.chapter-research .chapter-intro{grid-template-columns:1fr;gap:10px}.research-evidence{grid-template-columns:1fr}.research-visuals{height:clamp(140px,36vw,240px)}.research-direction{justify-content:flex-start;display:grid;gap:4px}}
+
+
+ .chapter-gallery-roots{grid-template-columns:1fr 1fr;grid-template-rows:auto auto;aspect-ratio:auto;align-self:center}
+.chapter-gallery-roots .chapter-photo:first-child{grid-column:1/3;grid-row:1;aspect-ratio:4/3}
+.chapter-gallery-roots .chapter-photo:first-child img{object-fit:contain;display:block}
+.chapter-gallery-roots .chapter-photo:not(:first-child){aspect-ratio:2.2}
+
+ .network-links{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin-top:26px;max-width:520px;align-items:center;border-top:1px solid #52645a24;padding-top:12px}
+.network-link{position:relative;display:flex;align-items:center;justify-content:center;min-width:0;height:78px;padding:9px 10px;border:0;background:transparent;transition:background .2s,transform .2s;line-height:1}
+.network-link+.network-link{border-left:1px solid #52645a24}
+.network-link:hover,.network-link:focus-visible{background:#ffffff55;transform:translateY(-2px)}
+.network-link:after{content:'↗';position:absolute;right:6px;top:5px;color:var(--red);font-size:14px;opacity:0;transition:opacity .2s}
+.network-link:hover:after,.network-link:focus-visible:after{opacity:1}
+.network-link img{width:100%;height:54px;object-fit:contain;display:block;max-width:148px;mix-blend-mode:multiply}
+.network-link:nth-child(2) img{width:112%;max-width:162px}
+.network-link:nth-child(3) img{height:55px;max-width:55px}
+.network-map{margin:0;min-width:0}
+.network-map>a{display:block;overflow:hidden;border:1px solid var(--line);border-radius:12px;background:#b3d2d9}
+.network-map img{display:block;width:100%;height:auto;object-fit:contain;transition:transform .25s}
+.network-map>a:hover img{transform:scale(1.015)}
+.network-map figcaption{margin-top:10px;display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;color:#52645a;font-size:13px}
+.network-map figcaption a{color:var(--red)}.network-map figcaption small{font-size:10px;color:#64736a}
+@media(max-width:620px){.network-links{max-width:none}.network-link{height:70px;padding:7px 8px}.network-map figcaption{font-size:12px}}
+
+/* Hero statement: a compact editorial rhythm with four deliberate lines. */
+.hero h1{font-size:clamp(52px,5.9vw,86px);font-weight:500;line-height:.93;letter-spacing:-.045em;margin:19px 0 0}
+.hero h1 .hero-word{display:block;white-space:nowrap}
+.hero h1 .hero-slogan{font-size:.46em;line-height:1.24;letter-spacing:-.015em;margin-top:16px;white-space:nowrap}
+.hero-rule{margin:20px 0 22px;width:44px}
+.hero{padding-top:clamp(126px,11.2vw,155px);padding-bottom:clamp(42px,4.6vw,66px)}
+@media(max-width:900px) and (min-width:621px){.hero h1{font-size:clamp(43px,6.3vw,57px)}.hero{padding-top:125px;padding-bottom:44px}.hero h1 .hero-slogan{font-size:.48em}}
+@media(max-width:620px){.hero{padding-top:105px;padding-bottom:35px}.hero h1{font-size:clamp(48px,11.5vw,69px)}.hero h1 .hero-slogan{font-size:.49em;margin-top:13px}.hero-rule{margin:16px 0 18px}}
+
+/* Match the stage gallery proportions and keep the tab panel stable. */
+.chapter-gallery-roots{grid-template-columns:1fr 1fr;grid-template-rows:minmax(0,2.25fr) minmax(0,1fr);aspect-ratio:1.6;align-self:center}
+.chapter-gallery-roots .chapter-photo:first-child{grid-column:1/3;grid-row:1;aspect-ratio:auto}
+.chapter-gallery-roots .chapter-photo:first-child img{object-fit:cover;object-position:center 15%}
+.chapter-gallery-roots .chapter-photo:not(:first-child){aspect-ratio:auto}
+.chapter-gallery-roots .chapter-photo:nth-child(2) img{object-position:center 77%}
+#archive>.chapter{min-height:var(--journey-panel-height,0px)}
+#archive>.chapter-research{justify-content:center}
+.journey-height-probe{position:absolute;visibility:hidden;pointer-events:none;left:0;top:0;display:block;overflow:hidden}
+@media(max-width:750px){.chapter-gallery-roots{aspect-ratio:1.5}}
+</style><style id="mascot-motion-style">
+/* The mascot stays an illustration; perspective, a shallow silhouette and a soft moving ground shadow give it a 2.5D presence. */
+.mascot-motion { --mascot-x:0deg; --mascot-y:0deg; --mascot-roll:0deg; --mascot-px:0px; --mascot-py:0px; perspective:850px; }
+.mascot-motion .mascot-ground { position:absolute; left:33%; bottom:8%; width:34%; height:3.7%; border-radius:50%; background:#624b3428; filter:blur(5px); transform:scale(.96); animation:mascotShadow 4.2s ease-in-out infinite; }
+.mascot-motion .mascot-float { display:block; position:relative; transform-style:preserve-3d; animation:mascotFloat 4.2s ease-in-out infinite; }
+.mascot-motion .mascot-tilt { display:block; position:relative; transform-style:preserve-3d; transform:translate3d(var(--mascot-px),var(--mascot-py),0) rotateX(var(--mascot-x)) rotateY(var(--mascot-y)) rotateZ(var(--mascot-roll)); transition:transform .52s cubic-bezier(.2,.7,.25,1); }
+.mascot-motion .mascot-depth { position:absolute; inset:0; background:url('/about/assets/manifesto-mascot.png') center/contain no-repeat; filter:brightness(.62) saturate(.8); transform:translateZ(-8px); }
+.mascot-motion .mascot-tilt img { position:relative; transform:translateZ(7px); filter:drop-shadow(0 5px 4px #5037211a); }
+@keyframes mascotFloat { 0%,100% { transform:translate3d(0,0,0); } 50% { transform:translate3d(0,-10px,0); } }
+@keyframes mascotShadow { 0%,100% { transform:scale(.96); opacity:.8; } 50% { transform:scale(.82); opacity:.48; } }
+@media(max-width:900px){.mascot-motion .mascot-ground{bottom:8%;filter:blur(3px)}}
+@media(prefers-reduced-motion:reduce){.mascot-motion .mascot-float,.mascot-motion .mascot-ground{animation:none}.mascot-motion .mascot-tilt{transform:none;transition:none}.mascot-motion .mascot-depth{display:none}.mascot-motion .mascot-tilt img{transform:none}}
+
+/* Animated eyes sit on the mascot's visor, in the same three-dimensional plane as the face. */
+.mascot-motion{--mascot-eye-x:0%;--mascot-eye-y:0%}
+.mascot-motion .mascot-pupil{display:block;position:absolute;top:41.3%;width:3.35%;height:4.8%;border-radius:50%;background:#39210f;pointer-events:none;transform:translate3d(calc(-50% + var(--mascot-eye-x)),calc(-50% + var(--mascot-eye-y)),8px);transition:transform .38s cubic-bezier(.2,.7,.25,1);backface-visibility:hidden}
+.mascot-pupil-left{left:51.5%}.mascot-pupil-right{left:68.1%}
+.mascot-pupil::after{content:"";position:absolute;left:20%;top:15%;width:29%;height:22%;border-radius:50%;background:#fff9e6}
+@media(prefers-reduced-motion:reduce){.mascot-motion .mascot-pupil{transform:translate(-50%,-50%);transition:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="learners-nav"><a href="/en/" class="learners-brand" aria-label="Back to Litchee Lab home"><img src="/about/assets/litchee-logo.png" alt="Litchee Lab"/></a><a href="/en/" class="back-home">Back to the Fab Lab <span>↗</span></a></header>
+<main id="main">
+<div class="wrap"><section class="hero" aria-label="About Litchee Lab"><div><div class="eyebrow">About Litchee Lab · Since 2014</div><h1><span class="hero-word">SEE</span> <span class="hero-word">MAKE</span> <span class="hero-word">CONNECT</span> <span class="hero-slogan">for Social Good</span></h1><div class="hero-rule"></div><p class="lead">Everyone deserves the opportunity to be a maker.</p><p class="desc">Litchee Lab is a Shenzhen-based education innovation lab rooted in design and engineering.</p></div><div class="hero-visual"><img class="photo" src="/about/assets/hero.jpg" alt="Fab City Challenge High School 2026 participants"><div class="cap">Fab City Challenge High School 2026</div></div></section></div>
+<div class="stripe"><div class="wrap"><div><strong>2014</strong><span>Founded in Shenzhen</span></div><div><strong>2016</strong><span>Joined the Fab Lab network</span></div><div><strong>2024</strong><span>Joined the Fab City network</span></div><div><strong>2026</strong><span>Exploring the Ancient City published</span></div></div></div>
+<nav class="about-section-nav" aria-label="About page sections"><div class="wrap"><a href="#manifesto">Our manifesto</a><a href="#journey">Our journey</a><a href="#network">Global network</a></div></nav>
+<section id="manifesto" class="section"><div class="wrap"><div class="head"><div><div class="eyebrow">Our Manifesto</div><h2>Unlock Creativity.</h2></div><p>Unlock creativity for everyone.<br>We want everyone to understand themselves, understand the world and have the ability to help change it.</p></div>
+<div class="manifesto-map manifesto-flip-map">
+<figure class="manifesto-map-art mascot-motion"><span class="mascot-ground" aria-hidden="true"></span><span class="mascot-float"><span class="mascot-tilt"><span class="mascot-depth" aria-hidden="true"></span><img src="/about/assets/manifesto-mascot.png" alt="Litchee Lab mascot"><span class="mascot-pupil mascot-pupil-left" aria-hidden="true"></span><span class="mascot-pupil mascot-pupil-right" aria-hidden="true"></span></span></span></figure>
+<article class="manifesto-note note-see"><button type="button" class="belief-flip" aria-pressed="false" aria-label="See — flip to explore our belief" aria-describedby="note-see-desc"><span class="belief-flip-inner"><span class="belief-face belief-front"><span class="belief-content"><span class="belief-word">See</span></span></span><span class="belief-face belief-back"><span class="belief-content" id="note-see-desc"><span class="belief-zh">See yourself, and see society.</span><span class="belief-description">Recognize each person’s individuality and embrace differences. Understand others’ circumstances and how social systems work, finding your place in the real world.</span></span></span></span></button></article>
+<article class="manifesto-note note-make"><button type="button" class="belief-flip" aria-pressed="false" aria-label="Make — flip to explore our belief" aria-describedby="note-make-desc"><span class="belief-flip-inner"><span class="belief-face belief-front"><span class="belief-content"><span class="belief-word">Make</span></span></span><span class="belief-face belief-back"><span class="belief-content" id="note-make-desc"><span class="belief-zh">Turn ideas into reality.</span><span class="belief-description">Develop a broad range of design and engineering methods, tools and skills. Through making, testing and iteration, develop the ability to turn ideas into reality.</span></span></span></span></button></article>
+<article class="manifesto-note note-connect"><button type="button" class="belief-flip" aria-pressed="false" aria-label="Connect — flip to explore our belief" aria-describedby="note-connect-desc"><span class="belief-flip-inner"><span class="belief-face belief-front"><span class="belief-content"><span class="belief-word">Connect</span></span></span><span class="belief-face belief-back"><span class="belief-content" id="note-connect-desc"><span class="belief-zh">Connect knowledge, people and the world.</span><span class="belief-description">Break down knowledge silos and cross disciplinary, cultural and geographic boundaries, creating new possibilities through diverse experiences and collaboration.</span></span></span></span></button></article>
+<article class="manifesto-note note-good"><button type="button" class="belief-flip" aria-pressed="false" aria-label="For Social Good — flip to explore our belief" aria-describedby="note-good-desc"><span class="belief-flip-inner"><span class="belief-face belief-front"><span class="belief-content"><span class="belief-word">For Social Good</span></span></span><span class="belief-face belief-back"><span class="belief-content" id="note-good-desc"><span class="belief-zh">Let making respond to real social needs.</span><span class="belief-description">Use design and technology to respond to the needs of people, communities and environments, creating a more inclusive and sustainable future together.</span></span></span></span></button></article>
+</div></div></section>
+<section id="journey" class="section journey"><div class="wrap"><div class="head"><div><div class="eyebrow">Our Journey</div><h2>One lab,<br>an ever-expanding world.</h2></div></div><div class="tabs journey-tabs" role="group" aria-label="Choose a period"><button aria-pressed="true" data-period="city"><span class="journey-period">2024–2026 · Learning with Communities</span><span class="journey-name">Learning with Communities</span></button><button aria-pressed="false" data-period="school"><span class="journey-period">2019–2023 · Exploring Education Systems</span><span class="journey-name">Rethinking Education Systems</span></button><button aria-pressed="false" data-period="roots"><span class="journey-period">2014–2018 · Connecting Maker Cultures</span><span class="journey-name">Connecting Maker Culture</span></button></div><div id="archive" class="archive" aria-live="polite"></div><div class="archive-footer"><span>Litchee Lab archive · select a photo to enlarge</span><button class="text-btn" id="nextPeriod">Earlier stories</button></div></div></section>
+<section id="network" class="section network"><div class="wrap network-grid"><div><div class="eyebrow">Our Network</div><h2>Rooted in Shenzhen.<br>Connected to the world.</h2><p>Starting with maker practice in Shenzhen, Litchee continues to participate in the global Fab Lab and Fab City networks. We learn together, share tools, bring international experience back to our communities and share local creations with the world.</p><div class="network-links" aria-label="Global network initiatives"><a class="network-link" href="https://www.fablabs.io/" target="_blank" rel="noopener noreferrer"><img src="/about/assets/network/fablab.svg" alt="Fab Lab logo"></a><a class="network-link" href="https://academany.org/" target="_blank" rel="noopener noreferrer"><img src="/about/assets/network/academany.png" alt="Academany logo"></a><a class="network-link" href="https://fab.city/" target="_blank" rel="noopener noreferrer"><img src="/about/assets/network/fabcity.svg" alt="Fab City logo"></a></div></div><figure class="network-map"><a href="https://www.fablabs.io/labs/map" target="_blank" rel="noopener noreferrer" aria-label="Open the live global Fab Lab map"><img src="/about/assets/network/fablab-world-map.jpg" alt="Map of Fab Labs around the world"></a><figcaption><a href="https://www.fablabs.io/labs/map" target="_blank" rel="noopener noreferrer">Global Fab Lab map ↗</a><small>Source: Fablabs.io · Google Maps</small></figcaption></figure></div></section>
+</main>
+<footer class="site-contact-footer" id="contact"><div class="contact-footer-heading"><p>CONTACT</p><h2>Let’s stay in touch.</h2><span>Follow our projects, events and learner stories.</span></div><div class="contact-footer-accounts" aria-labelledby="wechat-accounts-title"><h3 id="wechat-accounts-title">WeChat official accounts</h3><div class="contact-qr-grid"><figure><img src="/about/assets/contact/litchee-lab-wechat.jpg" alt="Litchee Lab WeChat QR code" width="258" height="258"/><figcaption>Litchee Lab</figcaption></figure><figure><img src="/about/assets/contact/fcc-hs-wechat.jpg" alt="Fab City Challenge High School WeChat QR code" width="258" height="258"/><figcaption>FCC High School</figcaption></figure></div></div><div class="contact-footer-links"><h3>Social media</h3><div class="contact-social-list"><a href="https://www.youtube.com/@LitcheeLab" target="_blank" rel="noreferrer"><span>YouTube</span><strong>@LitcheeLab</strong><em aria-hidden="true">↗</em></a><a href="https://www.instagram.com/fabcitychallenge.highschool" target="_blank" rel="noreferrer"><span>Instagram</span><strong>@fabcitychallenge.highschool</strong><em aria-hidden="true">↗</em></a><div class="contact-social-item"><span>WeChat enquiries</span><strong>@litcheelab333</strong><em aria-hidden="true">＋</em></div></div></div><div class="contact-footer-bottom"><span>© Litchee Lab</span><a href="https://litchee.site">litchee.site</a></div></footer>
+<dialog class="modal" id="detail"><button class="close" aria-label="Close">×</button><img id="modalImg" alt=""><div class="modal-content"><h3 id="modalTitle"></h3><p id="modalText"></p></div></dialog>
+<script>
+const periods=['city','school','roots'];
+const archive={
+roots:[
+{date:'2014',title:'Starting a maker lab in Shenzhen',body:'Litchee was founded to explore the connections between digital fabrication, design and education through making and practice.',img:'',feature:true},
+{date:'2016',title:'Joining the global Fab Lab network',body:'Digital fabrication connects local and international maker communities, including FAB2E and UK–Shenzhen exchanges.',img:'uk2016-group.jpg',caption:'2016 · UK–Shenzhen Maker Exchange'},
+{date:'2017',title:'Exchanging practices with global makers',body:'Continuing to exchange practical knowledge in open innovation and digital fabrication with the international Fab Lab community.',img:'fab2017.jpg',caption:'2017 · FAB13'},
+{date:'2018',title:'Open innovation and the Asia-Pacific maker network',body:'Participating in FAB14, FAN 4, Maker Conference Singapore and the Open Source Hardware Summit.',img:'fab2018.jpg',caption:'2018 · FAB14'},
+{date:'2019',title:'Advanced Women in STEM Fields',body:'Through the International Visitor Leadership Program (IVLP), exchanging innovation practices and community experiences from different regions.',img:'ivlp2019.jpg',caption:'2019 · IVLP · Advanced Women in STEM Fields'}
+],
+school:[
+{date:'2020',title:'Shekou in Bloom: Local Culture and STEAM',body:'Using local Shekou culture as a curriculum context, exploring teaching design that integrates science, technology, engineering, arts and mathematics into authentic settings.',img:'shekou.jpg',caption:'Shekou in Bloom curriculum research',doc:true,feature:true},
+{date:'2022',title:'Interdisciplinary arts high school curriculum design',body:'Moving beyond isolated skills toward interdisciplinary curricula, integrating design, science, technology and social questions into high school learning.',img:'sipc.jpg',caption:'SIPC Interdisciplinary Art High School Curriculum',doc:true},
+{date:'2023',title:'Breaking walls',body:'Using the RISE interdisciplinary curriculum to break disciplinary barriers and develop the ability to move from problem to prototype.',img:'breaking-walls.jpg',caption:'Breaking Walls · research article',doc:true},
+{date:'Since 2023',title:'Exploring the Ancient City: Community as Classroom',body:'Collaborating with Shenzhen Nantoucheng School on interdisciplinary project-based learning, connecting history and culture with students’ own observations, later documented in a curriculum publication.',img:'book.jpg',caption:'Exploring the Ancient City: An Interdisciplinary PBL Journey at Shenzhen Nantoucheng School',doc:true},
+{date:'2023',title:'Connecting human geography through speculative design',body:'Exploring how speculative design can enrich interdisciplinary project-based learning in human geography.',img:'speculative.jpg',caption:'Curriculum design and practice research',doc:true}
+],
+city:[
+{date:'2024',title:'Joined the Fab City network',body:'Launching Fab City Challenge High School, extending learning from classrooms into communities through authentic urban challenges, research, co-creation and prototyping.',img:'hands.jpg',caption:'FCC project in action (2025 report cover photo)',feature:true},
+{date:'2025',title:'From classrooms to cities',body:'The second edition connected Shapu and Nantou Ancient City in Shenzhen with Jichang Road Community in Chengdu. Students explored innovations responding to authentic community needs.',img:'community-2025.jpg',caption:'2025 · Community research and co-creation'},
+{date:'2025',title:'Bringing learning outcomes to the public',body:'Students presented prototypes, research and proposals to the public, iterating through dialogue with communities, educators and makers.',img:'show-2025.jpg',caption:'2025 · FCC exhibition and exchange'},
+{date:'2025',title:'From Classrooms to Cities',body:'The annual report documents project-based learning, urban prototyping, teaching methods, case studies and reflections.',img:'report-2025.jpg',caption:'FCC HS 2025 Report',doc:true},
+{date:'2026',title:'Learning with the City',body:'The third Fab City Challenge High School connected Shanghai, Shenzhen, Hong Kong and Guangzhou, exploring age-friendly design, urban biodiversity, rehabilitation and community memory.',img:'hero.jpg',caption:'FCC HS 2026 · participants',feature:true},
+{date:'2026',title:'Prototype: A Growing Organism',body:'Exhibiting student research, prototypes and iterations at Shenzhen Library Central Branch, showing how ideas grow from real-world problems.',img:'show-2026.jpg',caption:'Prototype: A Growing Organism · Shenzhen Library'},
+{date:'2026',title:'From Shenzhen to Boston',body:'Exhibiting student projects at FAB26 and exchanging ideas with the international Fab Lab community.',img:'boston.jpg',caption:'FAB26 · Boston'},
+{date:'2026',title:'Helping projects keep growing',body:'Continued learning through Fab One and related projects explores accessible design, digital fabrication and real needs.',img:'accessibility.jpg',caption:'FCC follow-up research · prototyping'},
+{date:'2026',title:'Exploring the Ancient City published',body:'Exploring the Ancient City: An Interdisciplinary PBL Journey at Shenzhen Nantoucheng School published, documenting interdisciplinary project-based learning grounded in local culture.',img:'book.jpg',caption:'Exploring the Ancient City publication',doc:true},
+{date:'2026',title:'Annual research and practice record',body:'Learning with the City records projects, research and cross-regional educational collaboration across four cities.',img:'report-2026.jpg',caption:'FCC HS 2026 Annual Report',doc:true}
+]};
+const chapters={
+city:{
+  title:'Learning in the Real World',
+  body:'In 2024, Litchee joined the Fab City network and initiated Fab City Challenge High School. We bring young people’s learning into communities and cities, collaborating with partners across regions to research real issues, design prototypes and share outcomes with the public. Through cross-city research, exhibitions, annual reports and the publication of Exploring the Ancient City, we are developing a distinctive educational model where the city is the learning environment and design and engineering connect learning with the real world.',
+  photos:[{img:'ancient-city-book.png',label:'Exploring the Ancient City publication',doc:true},{img:'community-2025.jpg',label:'Community research and co-creation'},{img:'show-2026.jpg',label:'Student outcomes and public exchange'}]
+},
+school:{
+  title:'Exploring Education Systems, Finding Our Direction',
+  body:'During this phase, Litchee studied curriculum standards, learning objectives and assessment across education systems, translating research into curriculum development, teaching practice and academic outcomes to explore how design and engineering can enrich education.',
+  photos:[{volumes:[{img:'shekou-growth.png',label:'Growing Shekou'},{img:'shekou-landscape.png',label:'Mountains and Sea'},{img:'shekou-making.png',label:'Manufacturing Shekou'},{img:'shekou-industry.png',label:'Smart Manufacturing'}],label:'Shekou in Bloom textbooks'},{img:'sipc-interior.jpg',label:'SIPC curriculum outline · core project structure and courses',doc:true},{img:'breaking-walls.jpg',label:'Educational practice breaking disciplinary barriers',doc:true}]
+},
+roots:{
+  title:'Rooting Maker Culture Locally',
+  body:'Litchee was founded in Shenzhen in 2014. In 2016, it became one of Shenzhen’s first municipal maker spaces, joined the global Fab Lab network and earned Fab Academy instructor certification. In 2017, Litchee presented its original curriculum at FAB13 in Chile, receiving support from Fab Lab founder and MIT professor Neil Gershenfeld, who personally held up Litchee’s teaching materials. In 2019, participation in IVLP Advanced Women in STEM Fields continued our international exchange and collaboration.',
+  photos:[{img:'fab2017.jpg',label:'2017 · FAB13 Chile, Neil Gershenfeld with Litchee’s original curriculum materials'},{img:'fab2018.jpg',label:'2018 · FAB14 global Fab Lab network'},{img:'ivlp2019.jpg',label:'2019 · IVLP Advanced Women in STEM Fields'}]
+}
+};
+let current=0;const detail=document.getElementById('detail'),modalImg=document.getElementById('modalImg'),modalTitle=document.getElementById('modalTitle'),modalText=document.getElementById('modalText');
+function openDetail(title,text,img){modalTitle.textContent=title;modalText.textContent=text;modalImg.classList.toggle('hidden',!img);if(img){modalImg.src='/about/assets/'+img;modalImg.alt=title}else modalImg.removeAttribute('src');detail.showModal()}
+detail.querySelector('.close').onclick=()=>detail.close();detail.addEventListener('click',e=>{if(e.target===detail)detail.close()});
+function render(index, measurementRoot=null){
+  const key=periods[index], chapter=chapters[key];
+  if(!measurementRoot){
+    current=index;
+    document.getElementById('nextPeriod').textContent=index===periods.length-1?'Return to recent stories':'Earlier stories';
+    document.querySelectorAll('.tabs button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.period===key)));
+  }
+  const root=measurementRoot||document.getElementById('archive');root.classList.remove('fade');root.replaceChildren();
+  const section=document.createElement('article');section.className='chapter';
+  const intro=document.createElement('div');intro.className='chapter-intro';
+  intro.innerHTML='<h3>'+chapter.title+'</h3><p>'+chapter.body+'</p>';
+  if(key==='school'){
+    section.classList.add('chapter-research');
+    const evidence=document.createElement('div');evidence.className='research-evidence';
+    function makeTrack(heading,outcome,photos,kind){
+      const track=document.createElement('section');track.className='research-track '+kind;
+      const title=document.createElement('h4');title.textContent=heading;
+      const note=document.createElement('p');note.className='research-outcome';note.textContent=outcome;
+      const visual=document.createElement('div');visual.className='research-visuals';
+      photos.forEach(photo=>{
+        const button=document.createElement('button');button.type='button';button.setAttribute('aria-label','View '+photo.label+' enlarged');
+        const image=document.createElement('img');image.src='/about/assets/'+photo.img;image.alt=photo.label;image.loading='lazy';
+        button.append(image);button.onclick=()=>openDetail(photo.label,'Curriculum research outcome',photo.img);visual.append(button);
+      });
+      track.append(title,note,visual);return track;
+    }
+    evidence.append(
+      makeTrack('Chinese national curriculum standards','Place-based interdisciplinary school curricula including Shekou in Bloom and Exploring the Ancient City',chapter.photos[0].volumes,'national-track'),
+      makeTrack('US high school curriculum · AP','Interdisciplinary high school curriculum and research including Breaking Walls',chapter.photos.slice(1),'international-track')
+    );
+    const result=document.createElement('div');result.className='research-direction';
+    result.innerHTML='<span>From research to our own educational direction</span><strong>Connecting subject knowledge and real problems through design and engineering</strong>';
+    section.append(intro,evidence,result);root.append(section);
+    if(!measurementRoot)requestAnimationFrame(()=>root.classList.add('fade'));return;
+  }
+  const gallery=document.createElement('div');gallery.className='chapter-gallery'+(key==='roots'?' chapter-gallery-roots':'');
+  chapter.photos.forEach((photo,i)=>{
+    if(photo.volumes){
+      const group=document.createElement('div');group.className='chapter-photo chapter-volume-grid';group.setAttribute('aria-label',photo.label);
+      photo.volumes.forEach(volume=>{
+        const button=document.createElement('button');button.type='button';button.setAttribute('aria-label','View '+volume.label+' textbook cover');
+        const img=document.createElement('img');img.src='/about/assets/'+volume.img;img.alt=volume.label;img.loading='lazy';button.append(img);
+        button.onclick=()=>openDetail(volume.label,'Shekou in Bloom textbooks',volume.img);group.append(button);
+      });
+      gallery.append(group);return;
+    }
+    const button=document.createElement('button');
+    button.type='button';button.className='chapter-photo'+(photo.doc?' chapter-document':'');
+    button.setAttribute('aria-label','View '+photo.label+' enlarged');
+    const image=document.createElement('img');image.src='/about/assets/'+photo.img;image.alt=photo.label;image.loading='lazy';
+    button.append(image);button.onclick=()=>openDetail(photo.label,'',photo.img);gallery.append(button);
+  });
+  section.append(intro,gallery);root.append(section);
+  if(!measurementRoot)requestAnimationFrame(()=>root.classList.add('fade'));
+}
+document.querySelectorAll('.tabs button').forEach((b,i)=>b.onclick=()=>render(i));document.getElementById('nextPeriod').onclick=()=>{render((current+1)%periods.length);document.querySelector('.tabs').scrollIntoView({behavior:'smooth',block:'center'})};render(0);
+function fitJourneyPanels(){
+  const target=document.getElementById('archive');
+  if(window.matchMedia('(max-width:750px)').matches){target.style.removeProperty('--journey-panel-height');return;}
+  const probe=document.createElement('div');probe.className='journey-height-probe';probe.setAttribute('aria-hidden','true');probe.inert=true;
+  probe.style.width=target.getBoundingClientRect().width+'px';target.parentElement.append(probe);
+  let height=0;
+  periods.forEach((_,i)=>{render(i,probe);height=Math.max(height,probe.firstElementChild.getBoundingClientRect().height)});
+  probe.remove();target.style.setProperty('--journey-panel-height',Math.ceil(height)+'px');
+}
+fitJourneyPanels();if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fitJourneyPanels);
+let journeyResize;window.addEventListener('resize',()=>{clearTimeout(journeyResize);journeyResize=setTimeout(fitJourneyPanels,100)});
+</script><script>
+document.querySelectorAll('.belief-flip').forEach(button=>{
+  button.addEventListener('click',event=>{
+    if(event.detail===0 || !window.matchMedia('(hover:hover)').matches){
+      button.setAttribute('aria-pressed',button.getAttribute('aria-pressed')==='true'?'false':'true');
+    }
+  });
+  button.addEventListener('keydown',event=>{if(event.key==='Escape')button.setAttribute('aria-pressed','false');});
+});
+</script>
+
+<script>
+(() => {
+  const buttons = [...document.querySelectorAll('.belief-flip')];
+  const mobile = window.matchMedia('(max-width:900px)');
+  if (!CSS.supports('clip-path', 'path("M0 0 L10 0 L10 10 Z")')) return;
+  function updateRoundedCuts(){
+    buttons.forEach(button => {
+      if (mobile.matches) {
+        button.style.removeProperty('clip-path');
+        button.style.removeProperty('mask-image');
+        button.style.removeProperty('-webkit-mask-image');
+        return;
+      }
+      const card = button.closest('.manifesto-note');
+      const W = button.clientWidth, H = button.clientHeight;
+      if (!W || !H) return;
+      const outer = 18, fillet = 17;
+      const intended = Math.min(245,Math.max(170,window.innerWidth*.19));
+      const maxD = Math.min(W,H)-outer-2;
+      const R = Math.min(intended,Math.sqrt(maxD*maxD+fillet*fillet)-fillet);
+      const d = Math.sqrt(R*R+2*R*fillet), t = R/(R+fillet);
+      const mirrorX = card.classList.contains('note-make') || card.classList.contains('note-good');
+      const mirrorY = card.classList.contains('note-connect') || card.classList.contains('note-good');
+      const xy = (x,y) => [(mirrorX?W-x:x).toFixed(2),(mirrorY?H-y:y).toFixed(2)].join(' ');
+      const M = (x,y) => 'M '+xy(x,y), L=(x,y)=>'L '+xy(x,y);
+      const A = (r,x,y,sweep=1) => 'A '+r.toFixed(2)+' '+r.toFixed(2)+' 0 0 '+(mirrorX!==mirrorY?1-sweep:sweep)+' '+xy(x,y);
+      const path = [
+        M(outer,0),L(W-outer,0),A(outer,W,outer),
+        L(W,H-d),A(fillet,W-fillet*t,H-d*t),
+        A(R,W-d*t,H-fillet*t,0),
+        A(fillet,W-d,H),L(outer,H),A(outer,0,H-outer),
+        L(0,outer),A(outer,outer,0),'Z'
+      ].join(' ');
+      button.style.clipPath='path("'+path+'")';
+      button.style.maskImage='none';
+      button.style.webkitMaskImage='none';
+    });
+  }
+  const observer = new ResizeObserver(updateRoundedCuts);
+  buttons.forEach(button=>observer.observe(button));
+  window.addEventListener('resize',updateRoundedCuts,{passive:true});
+  updateRoundedCuts();
+})();
+</script>
+
+<script id="mascot-motion-controller">
+(() => {
+  const map = document.querySelector('.manifesto-flip-map');
+  const art = map?.querySelector('.mascot-motion');
+  if (!art) return;
+  const reduce = window.matchMedia('(prefers-reduced-motion: reduce)');
+  const fine = window.matchMedia('(hover: hover) and (pointer: fine)');
+  const clamp = (v) => Math.max(-1, Math.min(1,v));
+  const setPose = (x=0,y=0,accent=false) => {
+    if(reduce.matches){x=0;y=0;}
+    art.style.setProperty('--mascot-x', `${(-y*(accent?12:10)).toFixed(2)}deg`);
+    art.style.setProperty('--mascot-y', `${(x*(accent?19:15)).toFixed(2)}deg`);
+    art.style.setProperty('--mascot-roll', `${(x*3).toFixed(2)}deg`);
+    art.style.setProperty('--mascot-px', `${(x*7).toFixed(2)}px`);
+    art.style.setProperty('--mascot-py', `${(y*4).toFixed(2)}px`);
+    art.style.setProperty('--mascot-eye-x', `${(x*61).toFixed(2)}%`);
+    art.style.setProperty('--mascot-eye-y', `${(y*45).toFixed(2)}%`);
+  };
+  const cardPose = card => {
+    if(!card) return false;
+    const x=card.matches('.note-make,.note-good')?1:-1;
+    const y=card.matches('.note-connect,.note-good')?1:-1;
+    setPose(x,y,true);return true;
+  };
+  let frame=0, touchReset;
+  map.addEventListener('pointermove',event=>{
+    if(!fine.matches||reduce.matches)return;
+    const {clientX,clientY}=event;
+    const card=event.target.closest('.manifesto-note');
+    cancelAnimationFrame(frame);
+    frame=requestAnimationFrame(()=>{
+      if(cardPose(card))return;
+      const rect=map.getBoundingClientRect();
+      setPose(clamp((clientX-rect.left-rect.width/2)/(rect.width/2)),clamp((clientY-rect.top-rect.height/2)/(rect.height/2)));
+    });
+  },{passive:true});
+  map.addEventListener('pointerleave',()=>{cancelAnimationFrame(frame);setPose();});
+  map.addEventListener('focusin',event=>{if(event.target.matches(':focus-visible'))cardPose(event.target.closest('.manifesto-note'));});
+  map.addEventListener('focusout',event=>{if(!map.contains(event.relatedTarget))setPose();});
+  map.addEventListener('click',event=>{
+    if(fine.matches||reduce.matches)return;
+    if(cardPose(event.target.closest('.manifesto-note'))){clearTimeout(touchReset);touchReset=setTimeout(()=>setPose(),1200);}
+  });
+  reduce.addEventListener('change',()=>setPose());
+})();
+</script>
+<a class="en-language-switch" href="/about/" hreflang="zh-CN" onclick="this.href+=location.hash">中文 / EN</a><style>.en-language-switch{position:fixed;z-index:1000;top:76px;right:20px;padding:9px 14px;border:1px solid #20222133;border-radius:22px;background:white;color:#202221;font:600 13px Arial;text-decoration:none}</style></body></html>
